@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Divya Dinesh Rane">
+    <title>Divya Dinesh Rane | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="portfolio-card">
+
+        <!-- Profile Section -->
+        <header class="profile-header">
+            <div class="avatar">DR</div>
+
+            <div class="profile-info">
+                <p class="eyebrow">MY PORTFOLIO</p>
+                <h1>Divya Dinesh Rane</h1>
+                <p class="role">B.Sc. IT Student • Web Developer</p>
+            </div>
+
+            <button class="theme-toggle" id="themeToggle" type="button">
+                ☾
+            </button>
+        </header>
+
+        <!-- About Section -->
+        <section class="section">
+            <h2>About Me</h2>
+            <p>
+                Hello! I am Divya, a B.Sc. Information Technology student
+                with an interest in web development and technology.
+                I enjoy learning new skills and creating useful projects
+                while improving my problem-solving abilities.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section">
+            <h2>My Skills</h2>
+
+            <div class="skill-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>C / C++</span>
+                <span>Go</span>
+                <span>MySQL</span>
+                <span>Git &amp; GitHub</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>My Projects</h2>
+                    <p class="section-subtitle">
+                        A few projects I have worked on.
+                    </p>
+                </div>
+
+                <span class="project-count">03 PROJECTS</span>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <span class="project-number">01</span>
+
+                    <div class="project-mark">B&amp;B</div>
+
+                    <h3>Brew &amp; Beans</h3>
+
+                    <p>
+                        A café-themed website project showcasing
+                        a coffee brand and its offerings.
+                    </p>
+
+                    <a
+                        class="project-link"
+                        href="https://divyarane-it.github.io/Brew-and-Beans/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Live Project ↗
+                    </a>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <span class="project-number">02</span>
+
+                    <div class="project-mark">IoT</div>
+
+                    <h3>Smart Mailbox IoT System</h3>
+
+                    <p>
+                        An IoT project that detects new mail and sends
+                        a notification using ESP32 and ThingSpeak.
+                    </p>
+
+                    <a
+                        class="project-link"
+                        href="https://divyarane-it.github.io/Smart-Mailbox-IoT-System/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Live Project ↗
+                    </a>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <span class="project-number">03</span>
+
+                    <div class="project-mark">SD</div>
+
+                    <h3>Smitha Class Dashboard</h3>
+
+                    <p>
+                        A dashboard website project for presenting
+                        class-related information in an organised way.
+                    </p>
+
+                    <a
+                        class="project-link"
+                        href="https://divyarane-it.github.io/SmithaClassDashboard/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Live Project ↗
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section">
+            <h2>Education</h2>
+
+            <h3>Bachelor of Science in Information Technology</h3>
+
+            <p>
+                Kirti M. Doongursee College,
+                University of Mumbai
+            </p>
+
+            <p class="muted">2024 – Present</p>
+        </section>
+
+        <!-- Contact Section -->
+        <footer class="contact-section">
+
+            <div>
+                <h2>Let's Connect</h2>
+
+                <p>
+                    Email:
+                    <a href="mailto:divyar0226@gmail.com">
+                        divyar0226@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    GitHub:
+                    <a href="https://github.com/divyarane-it"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        github.com/divyarane-it
+                    </a>
+                </p>
+            </div>
+
+            <button class="copy-button" id="copyEmail" type="button">
+                Copy Email
+            </button>
+
+        </footer>
+
+        <p class="status-message" id="statusMessage"></p>
+
+        <p class="footer-note">
+            © <span id="currentYear"></span> Divya Dinesh Rane
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
